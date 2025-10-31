@@ -1,0 +1,27 @@
+.app-container {
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.navigation {
+    background-color: #343a40;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    background-color: #495057;
+}
+
